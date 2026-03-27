@@ -59,7 +59,8 @@ const computedTitle = title ? `${title} | Briskett` : "Briskett";
 		lazyLoad: true, // inject once first TrezorConnect method is called
 		manifest: {
 			email: import.meta.env.PUBLIC_TREZOR_MANIFEST_EMAIL || "",
-			appUrl: import.meta.env.PUBLIC_TREZOR_MANIFEST_APP_URL || ""
+			appUrl: import.meta.env.PUBLIC_TREZOR_MANIFEST_APP_URL || "",
+			appName: "Briskett"
 		}
 	});
 
